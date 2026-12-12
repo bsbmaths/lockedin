@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locked In</title>
+<meta name="apple-mobile-web-app-title" content="Locked In">
+<meta name="application-name" content="Locked In">
+<meta name="theme-color" content="#0c0b0b">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+  // Locked In launcher. Opening this page shows the home-screen steps and an Open button.
+  // The address is quietly changed to ?go, so an icon saved from here (and bsbmaths.github.io/lockedin/?go) opens Locked In straight away.
+  var APP = 'https://script.google.com/a/macros/thebsbh.com/s/AKfycbxSrJLv3Xsx59Zs2jtVDORM5dvR5kc2_qh5_UIRIEAZ1i5EFkWQrMGkkCAAfZ4Ua6Sf4g/exec';
+  if (/[?&]go\b/.test(location.search)) location.replace(APP);
+  else history.replaceState(null, '', location.pathname + '?go');
+</script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:#0c0b0b;color:#fbf8f1;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;justify-content:center}
+  main{max-width:520px;width:100%;padding:28px 22px 40px}
+  .top{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .top img{width:64px;height:64px;border-radius:15px}
+  h1{margin:0;font-size:38px;font-weight:900;letter-spacing:1px;color:#ff4b3e;text-transform:uppercase}
+  .tag{color:#d8d2c8;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin:0 0 22px}
+  .go{display:block;text-align:center;background:#ff4b3e;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:15px;border-radius:6px;margin:0 0 26px}
+  h2{font-size:19px;margin:22px 0 8px}
+  ol{margin:0;padding-left:22px}
+  li{margin:6px 0}
+  b{color:#fff}
+  .nw{white-space:nowrap}
+  .note{font-size:14px;color:#a8a29a;margin-top:26px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><img src="apple-touch-icon.png" alt=""><h1>Locked In</h1></div>
+  <p class="tag">Scroll for marks.</p>
+  <a class="go" id="go" href="#">Open Locked In ›</a>
+
+  <h2><span class="nw">📱 Add Locked In</span> <span class="nw">to your home screen</span></h2>
+  <p><span class="nw">Do this on this page,</span> <span class="nw">before you tap Open.</span></p>
+
+  <h2>iPhone or iPad (Safari)</h2>
+  <ol>
+    <li>Tap <b>Share</b> <span class="nw">(the square with an arrow).</span></li>
+    <li>Tap <b class="nw">Add to Home Screen</b>.</li>
+    <li>Tap <b>Add</b>.</li>
+  </ol>
+
+  <h2>Android (Chrome)</h2>
+  <ol>
+    <li>Tap <b>⋮</b> <span class="nw">at the top right.</span></li>
+    <li>Tap <b class="nw">Add to Home screen</b>, <span class="nw">then <b>Add</b>.</span></li>
+  </ol>
+
+  <p class="note"><span class="nw">Use your school Google account</span> <span class="nw">(@thebsbh.com)</span> <span class="nw">when it asks you to sign in.</span></p>
+</main>
+<script>document.getElementById('go').href = APP;</script>
+</body>
+</html>
